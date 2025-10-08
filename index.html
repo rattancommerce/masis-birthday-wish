@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Kavita Masi 🎂</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+      height: 100vh;
+      background: linear-gradient(270deg, #ffb6c1, #d8b5ff, #a1c4fd, #c2e9fb);
+      background-size: 800% 800%;
+      animation: gradientShift 20s ease infinite;
+      color: #fff;
+      text-align: center;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5rem;
+      color: gold;
+      text-shadow: 0 0 12px rgba(255,255,255,0.8);
+      margin-top: 80px;
+      animation: fadeIn 3s ease forwards;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #fffbea;
+      margin: 10px auto;
+      max-width: 600px;
+      animation: fadeIn 4s ease forwards;
+    }
+
+    img {
+      margin-top: 40px;
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid rgba(255, 215, 0, 0.8);
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+      animation: fadeIn 5s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      border-radius: 50%;
+      animation: float 6s ease-in infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-600px) rotate(15deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    .confetti {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background-color: gold;
+      opacity: 0.8;
+      animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(100vh); opacity: 0; }
+    }
+
+    #ytPlayer {
+      margin-top: 30px;
+      width: 560px;
+      height: 315px;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(255,215,0,0.4);
+    }
+
+    @media (max-width: 600px) {
+      #ytPlayer {
+        width: 90%;
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday Kavita Masi 🎉</h1>
+  <p>Wishing you a day filled with love, laughter, and all the happiness you bring into our lives 💖</p>
+  <img src="https://images.unsplash.com/photo-1604014237800-1c1e8e4c0d7d?auto=format&fit=crop&w=600&q=80" alt="Birthday Celebration">
+
+  <!-- YouTube Video directly visible -->
+  <iframe 
+    id="ytPlayer"
+    src="https://www.youtube.com/embed/HuBLwUSehRE?autoplay=1"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+
+  <script>
+    // Balloons
+    for (let i = 0; i < 8; i++) {
+      const b = document.createElement('div');
+      b.classList.add('balloon');
+      b.style.left = Math.random() * 100 + 'vw';
+      b.style.backgroundColor = `hsl(${Math.random() * 360}, 70%, 70%)`;
+      b.style.animationDuration = 5 + Math.random() * 5 + 's';
+      document.body.appendChild(b);
+    }
+
+    // Confetti
+    for (let i = 0; i < 50; i++) {
+      const c = document.createElement('div');
+      c.classList.add('confetti');
+      c.style.left = Math.random() * 100 + 'vw';
+      c.style.top = Math.random() * -50 + 'px';
+      c.style.backgroundColor = `hsl(${Math.random() * 360}, 80%, 60%)`;
+      c.style.animationDuration = 3 + Math.random() * 3 + 's';
+      c.style.width = Math.random() * 8 + 4 + 'px';
+      c.style.height = c.style.width;
+      document.body.appendChild(c);
+    }
+  </script>
+</body>
+</html>
